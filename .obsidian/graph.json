@@ -1,0 +1,58 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"30-knowledge/00-wiki\"",
+      "color": {
+        "a": 1,
+        "rgb": 14833726
+      }
+    },
+    {
+      "query": "path:\"50-resources/원본\"",
+      "color": {
+        "a": 1,
+        "rgb": 5212747
+      }
+    },
+    {
+      "query": "path:\"10-projects\"",
+      "color": {
+        "a": 1,
+        "rgb": 3112862
+      }
+    },
+    {
+      "query": "path:\"40-personal\"",
+      "color": {
+        "a": 1,
+        "rgb": 15777598
+      }
+    },
+    {
+      "query": "path:\"00-system\"",
+      "color": {
+        "a": 1,
+        "rgb": 9080728
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1.3,
+  "lineSizeMultiplier": 1.2,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 160,
+  "scale": 1,
+  "close": false
+}

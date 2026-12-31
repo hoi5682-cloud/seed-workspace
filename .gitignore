@@ -1,0 +1,48 @@
+# macOS · Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# 옵시디언 — 열어 둔 창 배치는 기기마다 다르다
+.obsidian/workspace*.json
+.trash/
+
+# Claude Code local settings (per-user)
+.claude/settings.local.json
+
+# Node / scripts
+node_modules/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+secrets*.json
+*.key
+*.pem
+
+# Temp / work
+00-inbox/*.tmp
+.playwright-mcp/
+
+# Skill cache
+.cache/
+
+# 스킬 검증 작업물 (eval 실행 결과·fixture — 배포 대상 아님)
+.evals/
